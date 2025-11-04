@@ -1,6 +1,6 @@
-from flask import Flask, request, render_template_string
+from flask import Flask, request, render_template_string, send_file
 
-app = Flask(__name__)
+app = Flask(__name__, static_folder='resources')
 
 @app.route('/compra', methods=['POST'])
 def compra():
@@ -23,7 +23,7 @@ def compra():
 
 @app.route('/')
 def index():
-    return '<h2>Servidor Flask para la sugerencia de adquisición</h2>'
+    return send_file('sugerencia.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
