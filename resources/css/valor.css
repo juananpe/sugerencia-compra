@@ -1,0 +1,52 @@
+.formLabel {
+    font-weight: normal;
+}
+
+.formEntryArea {
+   margin: 10px 0px 0px 0px;
+}
+
+.formButtonArea {
+    margin-top: 20px;
+    text-align: right;
+}
+
+@font-face{font-family:'ehuSans';font-style:normal;font-weight:bold;src:url("resource/css/font/ehusans-bold-webfont.eot");src:url("resource/css/font/ehusans-bold-webfont.eot?#iefix") format("embedded-opentype"),url("resource/css/font/ehusans-bold-webfont.woff") format("woff"),url("resource/css/font/ehusans-bold-webfont.ttf") format("truetype"),url("resource/css/font/ehusans-bold-webfont.svg#ehusansbold") format("svg")}
+@font-face{font-family:'ehuSans';font-style:italic;font-weight:normal;src:url("resource/css/font/ehusans-italic-webfont.eot");src:url("resource/css/font/ehusans-italic-webfont.eot?#iefix") format("embedded-opentype"),url("resource/css/font/ehusans-italic-webfont.woff") format("woff"),url("resource/css/font/ehusans-italic-webfont.ttf") format("truetype"),url("resource/css/font/ehusans-italic-webfont.svg#ehusansitalic") format("svg")}
+@font-face{font-family:'ehuSans';font-style:normal;font-weight:normal;src:url("resource/css/font/ehusans-regular-webfont.eot");src:url("resource/css/font/ehusans-regular-webfont.eot?#iefix") format("embedded-opentype"),url("resource/css/font/ehusans-regular-webfont.woff") format("woff"),url("resource/css/font/ehusans-regular-webfont.ttf") format("truetype"),url("resource/css/font/ehusans-regular-webfont.svg#ehusansregular") format("svg")}
+@font-face{font-family:'ehuSerif';font-style:normal;font-weight:bold;src:url("resource/css/font/ehuserif-bold-webfont.eot");src:url("resource/css/font/ehuserif-bold-webfont.eot?#iefix") format("embedded-opentype"),url("resource/css/font/ehuserif-bold-webfont.woff") format("woff"),url("resource/css/font/ehuserif-bold-webfont.ttf") format("truetype"),url("resource/css/font/ehuserif-bold-webfont.svg#ehuserifbold") format("svg")}
+@font-face{font-family:'ehuSerif';font-style:italic;font-weight:normal;src:url("resource/css/font/ehuserif-italic-webfont.eot");src:url("resource/css/font/ehuserif-italic-webfont.eot?#iefix") format("embedded-opentype"),url("resource/css/font/ehuserif-italic-webfont.woff") format("woff"),url("resource/css/font/ehuserif-italic-webfont.ttf") format("truetype"),url("resource/css/font/ehuserif-italic-webfont.svg#ehuserifitalic") format("svg")}
+@font-face{font-family:'ehuSerif';font-style:normal;font-weight:normal;src:url("resource/css/font/ehuserif-regular-webfont.eot");src:url("resource/css/font/ehuserif-regular-webfont.eot?#iefix") format("embedded-opentype"),url("resource/css/font/ehuserif-regular-webfont.woff") format("woff"),url("resource/css/font/ehuserif-regular-webfont.ttf") format("truetype"),url("resource/css/font/ehuserif-regular-webfont.svg#ehuserif_regular") format("svg")}
+
+
+body {
+    font-family:"ehuSans",normal;
+    font-weight: normal;
+    margin-top: 0px;
+    text-align: center;
+}
+
+
+input {
+    margin-left: 4px;
+}
+
+td {
+    padding:5px;
+}
+
+.col1 {padding-right: 25px; text-align: right;}
+.col2 {padding-left: 25px; text-align: left;}
+
+
+.enlace {
+    font-weight: bold;  
+    font-size: 1.2em;
+    text-decoration: none;
+    background-color: #D9EBF6;
+    color: #5F95B5;
+}
+
+.enlace a:active, .enlace a:link, .enlace a:visited { 
+    text-decoration: none;
+}
